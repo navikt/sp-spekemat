@@ -1,10 +1,9 @@
 plugins {
-    id("no.nav.sykepenger.deployable")
+    id("no.nav.sykepenger.gradle-plugins.deployable")
 }
 
 sykepengerDeployable {
     mainClass = "no.nav.helse.spekemat.slakter.AppKt"
-    imageName = "${rootProject.name}-slakter"
 }
 
 dependencies {

@@ -1,7 +1,7 @@
-rootProject.name = "helse-spekemat"
+rootProject.name = "sp-spekemat-parent"
 include(
     "fabrikk",
-    "foredler",
+    "sp-spekemat",
     "slakter",
 )
 

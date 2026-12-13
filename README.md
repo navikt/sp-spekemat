@@ -8,9 +8,11 @@ Bygger opp «pølsene» i Speil: hvilke behandlinger som hører sammen i rader, 
 | App | Modul | Hva den gjør |
 |---|---|---|
 | spekemat-slakter | [slakter](slakter) | Leser hendelser om behandlinger fra rapiden og sender dem til spekemat |
-| spekemat | [foredler](foredler) | Lagrer pølsene og svarer med dem over HTTP |
+| spekemat | [sp-spekemat](sp-spekemat) | Lagrer pølsene og svarer med dem over HTTP |
 
 Modulen [fabrikk](fabrikk) er et bibliotek med reglene for hvordan pølsene og radene bygges.
+
+Imagene heter `sp-spekemat` og `sp-spekemat-slakter` etter repoet. Nais-applikasjonene heter av historiske grunner `spekemat` og `spekemat-slakter`, og ikke `sp-spekemat` og `sp-spekemat-slakter`.
 
 ## Hva appen gjør
 
